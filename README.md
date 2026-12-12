@@ -1,3 +1,6 @@
+Fully Build with Artificial Inteligence!
+
+
 # SonarMic Lite — nur Mikrofon, kein SteelSeries GG-Bloat
 
 Eine schlanke Copycat der **Mikrofon-Sektion** von SteelSeries Sonar:
